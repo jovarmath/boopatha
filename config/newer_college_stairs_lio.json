@@ -1,0 +1,29 @@
+{
+  "bag": "data/newer_college/stairs/prepared/sensors.mcap",
+  "imu": {
+    "topic": "/alphasense_driver_ros/imu",
+    "gyro_noise_density": 0.019,
+    "accel_noise_density": 0.019,
+    "gyro_bias_random_walk": 0.000266,
+    "accel_bias_random_walk": 0.0043,
+    "gravity_m_s2": 9.80655
+  },
+  "lidar": {
+    "topic": "/os_cloud_node/points",
+    "body_to_lidar": [
+      0.037,
+      -0.008,
+      -0.026,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "time_offset_s": 0.0,
+    "min_range_m": 0.5,
+    "max_range_m": 60.0
+  },
+  "slam": {
+    "imu_noise_scale": 0.1
+  }
+}

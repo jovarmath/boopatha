@@ -1,0 +1,29 @@
+{
+  "bag": "data/ntu_viral/restamped/eee_03.mcap",
+  "imu": {
+    "topic": "/imu/imu",
+    "gyro_noise_density": 0.00367396706572,
+    "accel_noise_density": 0.0365432018302,
+    "gyro_bias_random_walk": 2.66e-05,
+    "accel_bias_random_walk": 0.000433,
+    "gravity_m_s2": 9.8
+  },
+  "lidar": {
+    "topic": "/os1_cloud_node1/points",
+    "body_to_lidar": [
+      0.05,
+      0.0,
+      -0.055,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "time_offset_s": -0.1003,
+    "min_range_m": 1.0,
+    "max_range_m": 200.0
+  },
+  "slam": {
+    "imu_noise_scale": 0.1
+  }
+}

@@ -1,0 +1,6 @@
+[package]
+name = "lie"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

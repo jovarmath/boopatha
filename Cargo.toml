@@ -1,0 +1,48 @@
+[package]
+name = "boopatha"
+version = "0.3.0"
+edition = "2024"
+default-run = "boopatha"
+description = "Rust LiDAR + IMU SLAM: continuous-time incremental smoothing with submaps and loop closure"
+
+[workspace]
+resolver = "3"
+members = ["src/lie"]
+
+[workspace.package]
+version = "0.3.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+ctrlc = "3.5"
+mcap = "0.25"
+lz4_flex = "0.13"
+memmap2 = "0.9"
+lie = { path = "src/lie" }
+rerun = { version = "=0.36.3", default-features = false, features = ["sdk"] }
+re_sdk_types = "=0.36.3"
+rayon = "1.12"
+faer = "0.24.4"
+pprof = { version = "0.14", optional = true }
+dhat = { version = "0.3", optional = true }
+
+[features]
+# Signal-based sampling profiler (SLAM_PPROF=<folded stacks file>); off by default.
+profiling = ["dep:pprof"]
+# Heap profiler: writes dhat-heap.json in the working directory.
+heap-profiling = ["dep:dhat"]
+
+[profile.dev]
+opt-level = 2
+debug = 1
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+[profile.profiling]
+inherits = "release"
+debug = 1

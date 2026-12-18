@@ -1,0 +1,29 @@
+{
+  "bag": "data/hilti_2022/exp14/prepared/sensors.mcap",
+  "imu": {
+    "topic": "/alphasense/imu",
+    "gyro_noise_density": 0.019,
+    "accel_noise_density": 0.019,
+    "gyro_bias_random_walk": 0.000266,
+    "accel_bias_random_walk": 0.0043,
+    "gravity_m_s2": 9.805
+  },
+  "lidar": {
+    "topic": "/hesai/pandar",
+    "body_to_lidar": [
+      -0.008549999999999999,
+      -0.0009999999999999998,
+      0.054999999999999986,
+      0.7071067811865475,
+      -0.7071067811865475,
+      -0.0,
+      0.0
+    ],
+    "time_offset_s": 0.0,
+    "min_range_m": 0.5,
+    "max_range_m": 60.0
+  },
+  "slam": {
+    "imu_noise_scale": 0.1
+  }
+}

@@ -1,0 +1,10 @@
+/target/
+/.tools/
+/slam-output/
+/logs/
+/data/
+/output/
+*.copper
+/.idea/
+copper-crash-*.txt
+__pycache__/

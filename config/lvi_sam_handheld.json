@@ -1,0 +1,27 @@
+{
+  "bag": "data/lvi_sam/handheld.mcap",
+  "imu": {
+    "topic": "/imu_correct",
+    "gyro_noise_density": 0.001951337392,
+    "accel_noise_density": 0.05478366545,
+    "gyro_bias_random_walk": 3.878509383e-05,
+    "accel_bias_random_walk": 0.000392,
+    "gravity_m_s2": 9.8
+  },
+  "lidar": {
+    "topic": "/points_raw",
+    "body_to_lidar": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "time_offset_s": 0.0,
+    "min_range_m": 0.5,
+    "max_range_m": 200.0
+  },
+  "reference": "data/lvi_sam/gps_reference.csv"
+}

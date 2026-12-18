@@ -1,0 +1,5 @@
+-r requirements-datasets.txt
+scipy>=1.11,<2
+ruamel.yaml>=0.18,<0.19
+opencv-python-headless>=4.10,<5
+matplotlib>=3.8,<4
